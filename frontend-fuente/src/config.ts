@@ -49,11 +49,3 @@ export const REDES: { facebook: string; instagram: string; youtube: string; tikt
 
 export const VIDEOS_YOUTUBE: Video[] = C.videosYoutube ?? [];
 export const VIDEOS_TIKTOK: Video[] = C.videosTiktok ?? [];
-
-// Chat en vivo (tawk.to). Se puede cambiar en config.js con:
-//   chatEnVivo: { propiedad: '...', widget: '...' }   (o propiedad: '' para quitar el chat)
-export const CHAT_EN_VIVO: { propiedad: string; widget: string } = {
-  propiedad: '6afd0a04aba2d83cc2da1cb2',
-  widget: '1k7m6u997',
-  ...(C.chatEnVivo || {}),
-};
